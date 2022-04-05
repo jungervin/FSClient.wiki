@@ -17,11 +17,13 @@ ez egy C# írt program, ami különbőző csatornákról fogad és küld adatoka
 - SorosPort: serial/data topicba helyezi a soros port tratalmát
 - vJoy:  vjoy/button topicban
 - Átlátszó böngésző, amit „ráhúzhatunk” egy popup műszerre – G1000
+
   ![](https://github.com/jungervin/FSClient/blob/main/doc/images/TransparentWebView.png)
 
 
+
 # Telepítés
-Elsőként telepítsük egy MQTT Brokert. Pl. az Eclipse Mosquitto™
+Elsőként telepítsük egy MQTT Brokert. Pl. az [Eclipse Mosquitto™](https://mosquitto.org/)
 A **Mosquitto** esetében módosítani kell a configurációt!
 - allow_anonymous true
 - listener 1883 0.0.0.0
